@@ -1,0 +1,5 @@
+com\dataflow\qa\delete\DeleteUserTest.class
+com\dataflow\qa\base\BaseApiTest.class
+com\dataflow\qa\get\GetUserTest.class
+com\dataflow\qa\put\UpdateUserTest.class
+com\dataflow\qa\post\CreateUserTest.class
